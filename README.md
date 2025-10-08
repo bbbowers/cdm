@@ -1,0 +1,2 @@
+# cdm
+Conference Discord Manager
