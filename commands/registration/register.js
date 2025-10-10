@@ -1,5 +1,5 @@
 const { SlashCommandBuilder } = require('discord.js');
-const Registration = require('../models/registration');
+const Registration = require('../../models/registration');
 
 module.exports = {
 	cooldown: 5,
