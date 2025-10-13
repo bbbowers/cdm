@@ -1,10 +1,10 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { Client, Collection, GatewayIntentBits } = require('discord.js');
-const { token } = require('./secrets.json');
+const { token, dburi } = require('./secrets.json');
 const mongoose = require('mongoose');
 
-mongoose.connect('mongodb://localhost/mydb');
+mongoose.connect(dburi);
 
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
